@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bwu742hxpf3yd"]
+
+[ext_resource type="Script" uid="uid://d24ggc42q5tb3" path="res://src/levels/test_level_01/test_level_01.gd" id="1_yiob1"]
+[ext_resource type="Script" uid="uid://bqlh363yoik51" path="res://src/gameplay/camera/player_camera.gd" id="2_44koc"]
+[ext_resource type="Texture2D" uid="uid://cl60ug1hn86d" path="res://icon.svg" id="3_44koc"]
+
+[node name="TestLevel01" type="Node2D" unique_id=1112330527]
+script = ExtResource("1_yiob1")
+metadata/_custom_type_script = "uid://d24ggc42q5tb3"
+
+[node name="PlayerCamera" type="Camera2D" parent="." unique_id=1940475008]
+script = ExtResource("2_44koc")
+metadata/_custom_type_script = "uid://bqlh363yoik51"
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1341645597]
+position = Vector2(123, 77)
+texture = ExtResource("3_44koc")
