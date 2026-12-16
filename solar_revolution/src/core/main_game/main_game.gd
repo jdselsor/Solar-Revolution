@@ -5,7 +5,7 @@ class_name MainGame extends Node
 var _current_level: BaseLevel = null
 
 var _levels: Dictionary [String, String] = {
-	"f": "f"
+	"test_level_01": "uid://bwu742hxpf3yd"
 }
 
 # World Roots
@@ -19,8 +19,11 @@ var _levels: Dictionary [String, String] = {
 @onready var transition_root: Control = %TransitionRoot
 @onready var debug_root: Control = %DebugRoot
 
+func _ready() -> void:
+	load_level("test_level_01")
+
 func load_level (level_name: String):
-	pass
+	_deferred_load_level.call_deferred(level_name)
 
 func quit_game () -> void:
 	get_tree().root.propagate_notification(NOTIFICATION_WM_CLOSE_REQUEST)

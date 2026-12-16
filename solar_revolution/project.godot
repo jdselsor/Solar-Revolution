@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="solar_revolution"
+run/main_scene="uid://cowlxrrjt85m1"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Globals="*uid://do4rqp8q6xjdn"
 
 [display]
 
